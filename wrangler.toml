@@ -8,7 +8,18 @@ command = "chmod a+x build.sh && ./build.sh"
 directory = "./public"
 not_found_handling = "404-page"
 
+[observability]
+enabled = true
+head_sampling_rate = 1
+redact_query_string = false
+
 [observability.logs]
 enabled = true
+head_sampling_rate = 1
 invocation_logs = true
+persist = true
+
+[observability.traces]
+enabled = true
+head_sampling_rate = 1
 persist = true
