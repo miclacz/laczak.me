@@ -1,5 +1,5 @@
 name = "laczak-www"
-compatibility_date = "2026-26-11"
+compatibility_date = "2026-11-26"
 
 [build]
 command = "chmod a+x build.sh && ./build.sh"
