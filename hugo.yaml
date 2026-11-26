@@ -14,7 +14,7 @@ minify:
 params:
   env: production
   title: 
-  description: "Michał Łąćzak"
+  description: "Michał Łączak"
   author: "Michał Łączak"
   DateFormat: "January 2, 2006"
   defaultTheme: auto
